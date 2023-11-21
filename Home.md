@@ -13,8 +13,8 @@ Live weather data acquired from [visualCrossing.com](visualCrossing.com), repres
 
 **Green House functions**
 * Top Roof left and right open-close 
-*   >Rotating from 0 to 200 in any position
-*   >Automatically closes roof left or right according to wind direction and speed>10Km/h
+   >Rotating from 0 to 200 in any position
+   >Automatically closes roof left or right according to wind direction and speed>10Km/h
 * Ventilation system works manual or automated
 *   >  Manual start ventilation using 5 levels of speed
 *   >  If inside temperature and humidity is higher than outside, ventilation  reduces them
