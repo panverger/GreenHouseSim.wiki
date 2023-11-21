@@ -27,9 +27,11 @@ Config page for settings
 4.	Wind speed low limit for closing roof
 
 Resources 
-Verge3D : https://www.soft8soft.com/verge3d/ 
-Paho MQTT : https://eclipse.dev/paho/ 
+Verge3D : https://www.soft8soft.com/verge3d/
+Paho MQTT : https://eclipse.dev/paho/
+
 Get weather condition from specific place : https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/Rethymno?unitGroup=metric&include=current&key=TW7EQVLWLX7F6V9G93YB5SL2H&contentType=json
+
 Solar panel and temperature
 https://www.bostonsolar.us/solar-blog-resource-center/blog/how-do-temperature-and-shade-affect-solar-panel-efficiency/ 
 Reduce of efficiency -> (temp-25) * 0.38%
