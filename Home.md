@@ -6,7 +6,7 @@ Model was built in blender software and exported in gltf format
 
 Verge3d software used for 3d interaction and logic
 
-Paho MQTT library for Javascript used for IOT communication 
+Paho MQTT library for Javascript used for IOT communication (use wss protocol on 8081 port if host in https - options useSSL:true)
 
 Live weather data acquired from [visualCrossing.com](visualCrossing.com), representing the outside weather conditions
 
@@ -35,7 +35,7 @@ Config page for settings
 You can set your own settings for MQTT broker e.t.c. at config.js file
 
 
-**Resources **
+**Resources**
 
 Verge3D : https://www.soft8soft.com/verge3d/
 
