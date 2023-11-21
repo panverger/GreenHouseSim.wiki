@@ -24,7 +24,7 @@ Live weather data acquired from [visualCrossing.com](visualCrossing.com), repres
 
 **Admin page**
 
-Set
+Set the inside temperature and humidity for GreenHouse manually using admin page. MQTT messages are sending 
 
 Config page for settings
 1.	Real place of Green House
