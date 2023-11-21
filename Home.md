@@ -13,11 +13,11 @@ Live weather data acquired from [visualCrossing.com](visualCrossing.com), repres
 
 **Green House functions**
 * Top Roof left and right open-close 
-   >Rotating from 0 to 200 in any position
-   >Automatically closes roof left or right according to wind direction and speed>10Km/h
+    - Rotating from 0 to 200 in any position
+    - Automatically closes roof left or right according to wind direction and speed>10Km/h
 * Ventilation system works manual or automated
-*   >  Manual start ventilation using 5 levels of speed
-*   >  If inside temperature and humidity is higher than outside, ventilation  reduces them
+    - Manual start ventilation using 5 levels of speed
+    - If inside temperature and humidity is higher than outside, ventilation  reduces them
 * Adjust glass transparency of green house 
 * Control lights inside green house
 * Photovoltaic panel produces energy according to solar radiation of live weather data
@@ -49,7 +49,7 @@ https://www.bostonsolar.us/solar-blog-resource-center/blog/how-do-temperature-an
 Reduce of efficiency -> (temp-25) * 0.38%
 
 
-**Links to demostration**
+**Demostration links**
 
 * Index.html: https://v3d.net/nst
 * Admin.html: https://v3d.net/nss 
